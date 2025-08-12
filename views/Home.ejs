@@ -1,0 +1,26 @@
+  <% layout("/layouts/boilerplate") %>
+  <body class="bg-pink-100">
+    
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 px-1 gap-1 gap-y-5"
+    >
+      <% listings.forEach(listing => {%>
+      <a href="/listings/<%=listing._id%>">
+        <div class="min-h-60">
+          <div class="h-60">
+            <img
+              src="<%=listing.image.url%>"
+              alt="<%=listing.image.filename%>"
+              class="h-full w-full rounded-t-2xl"
+            />
+          </div>
+          <div class="bg-pink-300 rounded-b-2xl px-5 py-2 font-bold">
+            <p><%=listing.title %></p>
+            <p><%=listing.location %></p>
+            <p>&#8377; <%=listing.price %>/night</p>
+          </div>
+        </div>
+      </a>
+      <%}); %>
+    </div>
+  </body>

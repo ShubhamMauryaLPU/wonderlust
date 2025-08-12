@@ -1,0 +1,36 @@
+<nav
+  class="flex justify-between items-center bg-blue-950 sticky top-0 w-full px-6 py-4 text-white font-bold font-serif ring-offset-amber-300 z-50"
+>
+  <ul class="flex space-x-6">
+    <li><a href="/">Home</a></li>
+    <li><a href="/listings">Listings</a></li>
+    <li><a href="/listings/new">Add New Listings</a></li>
+  </ul>
+
+  <div class="flex space-x-3">
+    <% if(!currUser) {%>
+    <a href="/user/login">
+      <button
+        class="border px-4 py-1 rounded bg-green-500 hover:bg-green-400 text-black"
+      >
+        Login
+      </button>
+    </a>
+    <a href="/user/signup">
+      <button
+        class="border px-4 py-1 rounded bg-green-500 hover:bg-green-400 text-black"
+      >
+        Register
+      </button>
+    </a>
+    <% } %> <% if(currUser){ %>
+    <a href="/user/logout">
+      <button
+        class="border px-4 py-1 rounded bg-red-500 hover:bg-red-400 text-black"
+      >
+        Logout
+      </button>
+    </a>
+    <% } %>
+  </div>
+</nav>

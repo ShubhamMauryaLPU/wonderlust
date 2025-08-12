@@ -1,0 +1,74 @@
+<% layout("/layouts/boilerplate") %> <%=success %>
+<body class="bg-pink-100">
+  <h1 class="text-3xl text-center font-bold font-serif py-2">
+    Create New Listing
+  </h1>
+  <div
+    class="flex justify-center item-center text-xl w-150 min-h-120 mx-auto bg-pink-400 rounded-xl px-4"
+  >
+    <form action="/listings/new" method="post" enctype="multipart/form-data">
+      <div>
+        <label for="title" class="font-bold">Title: </label>
+        <input
+          type="text"
+          name="title"
+          id="title"
+          class="bg-white border rounded-md w-full"
+        />
+      </div>
+      <div>
+        <label for="description" class="font-bold">Description: </label>
+        <textarea
+          name="description"
+          id="description"
+          rows="5"
+          class="bg-white border rounded-md w-full"
+        ></textarea>
+      </div>
+      <div>
+        <label for="image" class="font-bold">Upload Listing Image: </label>
+        <input
+          type="file"
+          name="image"
+          id="image"
+          class="bg-white border rounded-md w-full"
+          required
+        />
+      </div>
+      <div>
+        <label for="price" class="font-bold">Price: </label>
+        <input
+          type="number"
+          name="price"
+          id="price"
+          class="bg-white border rounded-md w-full"
+        />
+      </div>
+      <div class="flex">
+        <div>
+          <label for="location" class="font-bold">City: </label>
+          <input
+            type="text"
+            name="location"
+            id="location"
+            class="bg-white border rounded-md w-full"
+          />
+        </div>
+        <div>
+          <label for="country" class="font-bold">Country: </label>
+          <input
+            type="text"
+            name="country"
+            id="country"
+            class="bg-white border rounded-md w-full"
+          />
+        </div>
+      </div>
+      <button
+        class="bg-green-500 font-bold text-white rounded-md border py-2 px-10 hover:bg-green-600 my-2"
+      >
+        Create New
+      </button>
+    </form>
+  </div>
+</body>

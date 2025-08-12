@@ -1,0 +1,45 @@
+<% layout("./layouts/boilerplate.ejs") %>
+<body class="bg-gradient-to-b from-orange-200 to-orange-300 h-[100vh]">
+  <h1 class="font-bold text-2xl font-serif py-2 text-center">User Login</h1>
+  <div class="flex justify-center items-center">
+    <form
+      action="/user/login"
+      method="post"
+      class="mt-15 w-100 border p-4 bg-orange-200 rounded-lg"
+    >
+      <div>
+        <label for="username">Username</label>
+        <input
+          type="text"
+          name="username"
+          id="username"
+          placeholder="Enter Username"
+          class="w-full border bg-white rounded-md py-1"
+        />
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input
+          type="password"
+          name="password"
+          id="password"
+          placeholder="Enter Password"
+          class="w-full border bg-white rounded-md py-1"
+        />
+      </div>
+      <div>
+        <button
+          class="border rounded-md bg-amber-500 hover:bg-amber-600 my-3 w-full py-1"
+        >
+          Login
+        </button>
+      </div>
+      <p class="text-end">
+        Not a member?
+        <a href="/user/signup" class="text-blue-700 hover:text-blue-900"
+          >register</a
+        >
+      </p>
+    </form>
+  </div>
+</body>
